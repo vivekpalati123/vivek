@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Parkinsans:wght@300..800&family=Sixtyfour&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Parkinsans:wght@300..800&family=Sixtyfour&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    background-image: url("images/bg.jpg");
+    height: 100vh;
+    background-size: 100vw 100vh;
+    padding: 40px;
+    box-sizing: border-box;
+}
+.content{
+    display: flex;
+    background-color: aliceblue;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px gold;
+    width: 50%;
+    height: 50vh;
+    padding: 20px;
+    text-align: center;
+}
+
+.content h1{
+    font-family: "Parkinsans", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(210, 164, 222);
+}
+
+p{
+    margin: 20px 0px;
+    font-family: "Parkinsans", sans-serif;
+    font-size: 16px;
+    font-weight: 100;
+    font-style: normal;
+    color: rgb(169, 43, 43);   
+}
+
+.content button{
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+}
+
+.delivery{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.active {
+    position: relative;
+    animation: loading 5s linear forwards;
+}
+
+@keyframes loading{
+    from{
+        left: 0px
+    }
+    to{
+        left: calc(100% - 80px)
+    }
+}
+
+@media(max-width: 500px){
+    .content{
+        width: 100%;
+    }
+}
